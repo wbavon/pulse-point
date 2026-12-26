@@ -55,6 +55,12 @@ npm test          # 18 unit tests, node:test, no dependencies
 - `tests/engine.test.mjs` — scoring, combo, gold ×2, decoy −150, expiry, levels, ranks, spawn bounds, the first-15-seconds no-decoy rule, and the leaderboard (top 5, per day, name sanitising, reset).
 - `scripts/browser-check.mjs` — optional: drives a real headless Chrome over CDP, plays a whole run by dispatching `pointerdown` at the live target, and asserts the result screen appears. (See `docs/BROWSER-TEST.md`.)
 
+## Demo video
+
+`media/pulse-point-demo.mp4` — 79 s, 1400×814, narrated. Title card (6 s) → one uninterrupted real
+run in a real browser (63 s, 30 fps screencast of an automated player: 53 hits, 41,256, rank S) →
+rules end card (10 s).
+
 ## How it is built
 
 ```
