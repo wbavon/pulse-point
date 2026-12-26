@@ -89,7 +89,8 @@ javascript, html, css, canvas, webaudio, localstorage, node, node:test, github-p
 
 - Live: https://wbavon.github.io/pulse-point/
 - Code (MIT): https://github.com/wbavon/pulse-point
-- Demo video: *(add the YouTube link after upload — 79 s, narrated)*
+- Demo video: *(add the YouTube link after upload — 79 s, narrated; file in repo at media/pulse-point-demo.mp4)*
+- Bonus Prize (Best AI-Powered Workflow Story) write-up: https://github.com/wbavon/pulse-point/blob/main/AI_SHOWCASE.md
 - JetBrains tool notes: `docs/TOOLING.md`
 - Testing instructions for judges: see the section below.
 
