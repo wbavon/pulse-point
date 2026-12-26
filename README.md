@@ -83,6 +83,11 @@ ran the project's full deep inspection, found **6 live problems** (3 dead ESM im
 variables), all of which were fixed and re-checked to 0. Details and commands: `docs/TOOLING.md`;
 findings summary: `docs/pycharm-inspection-summary.txt`.
 
+## Bonus: AI workflow story
+
+`AI_SHOWCASE.md` — what the AI agent did, what the human did, and the moment PyCharm's
+headless inspection caught six problems the unit tests could not see.
+
 ## License
 
 [MIT](LICENSE)
