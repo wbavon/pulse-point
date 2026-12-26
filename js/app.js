@@ -1,10 +1,10 @@
 // Pulse Point browser glue: canvas rendering + pointer input + screens.
 // All game rules live in engine.js (pure, unit-tested); this file is DOM only.
 import {
-  CONFIG, createGame, elapsedOf, levelAt, multiplierFor, spawnTarget, spawnGap, resolveClick,
+  createGame, elapsedOf, levelAt, multiplierFor, spawnTarget, spawnGap, resolveClick,
   expireTarget, isOver, result, rankFor, dailySeed,
 } from './engine.js';
-import { readBoard, addScore, resetBoard, readName, writeName, dayKey, KEEP } from './board.js';
+import { readBoard, addScore, resetBoard, readName, writeName, KEEP } from './board.js';
 
 const $ = (id) => document.getElementById(id);
 const app = $('app');
@@ -26,7 +26,6 @@ let lastTarget = null;
 let pops = [];
 let soundOn = true;
 let audioCtx = null;
-let pointerDown = false;
 let displayScale = 1;
 
 // ---------------------------------------------------------------- utilities
@@ -52,10 +51,6 @@ function beep(freq, ms, type = 'sine', gain = 0.08) {
     o.connect(g).connect(audioCtx.destination);
     o.start(); o.stop(audioCtx.currentTime + ms / 1000);
   } catch {}
-}
-
-function fmt(n, digits = 0) {
-  return Number.isFinite(n) ? n.toFixed(digits) : '–';
 }
 
 // ---------------------------------------------------------------- screens

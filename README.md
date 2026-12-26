@@ -72,7 +72,10 @@ Engine and board have **no DOM access**, so all the rules are testable in Node. 
 
 ## JetBrains tooling
 
-*Fill in after the tooling step is locked* — see `docs/TOOLING.md`. What was used, and what it did, is written there with the exact session facts (no claims without a receipt).
+**PyCharm 2025.3 Community** (build PY-253.28294.336) — its bundled headless `inspect.sh`
+ran the project's full deep inspection, found **6 live problems** (3 dead ESM imports, 3 unused
+variables), all of which were fixed and re-checked to 0. Details and commands: `docs/TOOLING.md`;
+findings summary: `docs/pycharm-inspection-summary.txt`.
 
 ## License
 

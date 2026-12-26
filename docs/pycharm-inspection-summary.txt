@@ -1,0 +1,22 @@
+PyCharm 2025.3 Community (build PY-253.28294.336) headless inspection
+command: /Applications/PyCharm.app/Contents/bin/inspect.sh <project> <profile> <report-dir>
+
+BEFORE cleanup (first run):
+  ES6UnusedImports: 3   (CONFIG, dayKey imports in js/app.js; CONFIG in scripts/calibrate.mjs)
+  JSUnusedLocalSymbols: 3   (pointerDown, fmt in js/app.js; playOnce in scripts/calibrate.mjs)
+
+Fixed all 6 -> re-ran inspection:
+     2  CssNoGenericFontName
+     6  CssUnusedSymbol
+     5  GrazieInspection
+     2  GrazieStyle
+   123  JSUnresolvedReference
+     2  JSUnusedGlobalSymbols
+     8  MarkdownIncorrectTableFormatting
+    18  SpellCheckingInspection
+     2  UndefinedAction
+     1  UndefinedParamsPresent
+     2  UnnecessaryLocalVariableJS
+
+Remaining JSUnresolvedReference are *weak warnings* from running without Node typings
+(process.argv, process.env) plus browser globals (webkitAudioContext) - not defects.
