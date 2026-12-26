@@ -4,6 +4,8 @@ A 60-second reflex game built to run at a **Cloud9 × JetBrains event booth** �
 
 Built for **Cloud9 x JetBrains: Sky's The Limit Hackathon 2026 — Category 3: Event Mini Game**.
 
+**Play it live: https://wbavon.github.io/pulse-point/**
+
 ![Pulse Point start screen](docs/screenshots/start.png)
 
 ## What it is
