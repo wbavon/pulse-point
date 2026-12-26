@@ -1,0 +1,12 @@
+{
+  "name": "pulse-point",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Pulse Point — a 60-second reflex game built to run at a Cloud9 x JetBrains event booth (Cloud9 x JetBrains: Sky's The Limit Hackathon 2026).",
+  "license": "MIT",
+  "scripts": {
+    "start": "node scripts/serve.mjs",
+    "test": "node --test tests/*.test.mjs"
+  }
+}
